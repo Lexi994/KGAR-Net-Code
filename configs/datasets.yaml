@@ -1,0 +1,36 @@
+datasets:
+  plantdoc:
+    raw_dir: data/raw/PlantDoc-Dataset
+    processed_dir: data/processed/plantdoc
+    task: single_label
+    role: main_realistic_benchmark
+    note: "Use fixed class folders and a saved stratified train/val/test split."
+
+  plant_pathology_2021_fgvc8:
+    raw_dir: data/raw/plant-pathology-2021-fgvc8
+    processed_dir: data/processed/plant_pathology_2021
+    task: multi_label
+    role: main_multilabel_benchmark
+    note: "Use train.csv labels and sigmoid/BCE evaluation."
+
+  plant_pathology_2020_fgvc7:
+    raw_dir: data/raw/plant-pathology-2020-fgvc7
+    processed_dir: data/processed/plant_pathology_2020
+    task: single_label
+    role: small_realistic_validation
+    note: "Healthy, scab, rust, and complex/multiple-disease labels."
+
+  plantvillage:
+    raw_dir: data/raw/plantvillage
+    processed_dir: data/processed/plantvillage
+    task: single_label
+    role: controlled_supplement
+    note: "Use as a controlled-setting supplement, not as the only evidence."
+
+  fieldplant:
+    raw_dir: data/raw/FieldPlant
+    processed_dir: data/processed/fieldplant
+    task: single_label_or_detection_to_classification
+    role: optional_generalization
+    note: "Use only if downloaded and converted into image-level classification."
+

@@ -1,0 +1,74 @@
+class_name,crop,disease,pathogen_type,symptom_terms,color_terms,lesion_shape,distribution,confusable_classes
+Apple Scab Leaf,apple,,fungal,scab lesions;spots;necrosis,brown;olive;dark,round spots;scabby lesions,scattered,Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;multiple_diseases;powdery_mildew
+Apple leaf,apple,,healthy,normal leaf,green,none,whole leaf,
+Apple rust leaf,apple,,fungal,rust pustules;chlorosis;spots,orange;yellow;brown,round spots;pustules,scattered,Apple Scab Leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;multiple_diseases;powdery_mildew
+Apple___Apple_scab,apple,,fungal,scab lesions;spots;necrosis,brown;olive;dark,round spots;scabby lesions,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Black_rot;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;multiple_diseases;powdery_mildew
+Apple___Black_rot,apple,,fungal,leaf spots;necrosis;concentric rings,brown;black;yellow,round spots;concentric rings,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;multiple_diseases;powdery_mildew
+Apple___Cedar_apple_rust,apple,,fungal,rust pustules;chlorosis;spots,orange;yellow;brown,round spots;pustules,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;complex;frog_eye_leaf_spot;multiple_diseases;powdery_mildew
+Apple___healthy,apple,,healthy,normal leaf,green,none,whole leaf,
+Bell_pepper leaf,bell pepper,,healthy,normal leaf,green,none,whole leaf,
+Bell_pepper leaf spot,bell pepper,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,
+Blueberry leaf,blueberry,,healthy,normal leaf,green,none,whole leaf,
+Blueberry___healthy,blueberry,,healthy,normal leaf,green,none,whole leaf,
+Cherry leaf,cherry,,healthy,normal leaf,green,none,whole leaf,
+Cherry_(including_sour)___Powdery_mildew,cherry  including sour,,fungal,powdery growth;chlorosis,white;yellow;green,powdery patches,leaf surface;scattered,
+Cherry_(including_sour)___healthy,cherry  including sour,,healthy,normal leaf,green,none,whole leaf,
+Corn Gray leaf spot,corn,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Corn leaf blight;Corn rust leaf
+Corn leaf blight,corn,,fungal,spots;discoloration,brown;yellow;green,irregular lesions,scattered,Corn Gray leaf spot;Corn rust leaf
+Corn rust leaf,corn,,fungal,rust pustules;chlorosis;spots,orange;yellow;brown,round spots;pustules,scattered,Corn Gray leaf spot;Corn leaf blight
+Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,corn  maize,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Corn_(maize)___Common_rust_;Corn_(maize)___Northern_Leaf_Blight
+Corn_(maize)___Common_rust_,corn  maize,,fungal,rust pustules;chlorosis;spots,orange;yellow;brown,round spots;pustules,scattered,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot;Corn_(maize)___Northern_Leaf_Blight
+Corn_(maize)___Northern_Leaf_Blight,corn  maize,,fungal,spots;discoloration,brown;yellow;green,irregular lesions,scattered,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot;Corn_(maize)___Common_rust_
+Corn_(maize)___healthy,corn  maize,,healthy,normal leaf,green,none,whole leaf,
+Grape___Black_rot,grape,,fungal,leaf spots;necrosis;concentric rings,brown;black;yellow,round spots;concentric rings,scattered,Grape___Esca_(Black_Measles);Grape___Leaf_blight_(Isariopsis_Leaf_Spot);grape leaf black rot
+Grape___Esca_(Black_Measles),grape,,fungal,spots;discoloration,brown;yellow;green,irregular lesions,scattered,Grape___Black_rot;Grape___Leaf_blight_(Isariopsis_Leaf_Spot);grape leaf black rot
+Grape___Leaf_blight_(Isariopsis_Leaf_Spot),grape,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Grape___Black_rot;Grape___Esca_(Black_Measles);grape leaf black rot
+Grape___healthy,grape,,healthy,normal leaf,green,none,whole leaf,
+Orange___Haunglongbing_(Citrus_greening),orange,,bacterial,spots;discoloration,brown;yellow;green,irregular lesions,scattered,
+Peach leaf,peach,,healthy,normal leaf,green,none,whole leaf,
+Peach___Bacterial_spot,peach,,bacterial,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,
+Peach___healthy,peach,,healthy,normal leaf,green,none,whole leaf,
+"Pepper,_bell___Bacterial_spot",pepper  bell,,bacterial,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,
+"Pepper,_bell___healthy",pepper  bell,,healthy,normal leaf,green,none,whole leaf,
+Potato leaf early blight,potato,,fungal,necrotic spots;concentric rings;chlorosis,brown;yellow,round lesions;concentric rings,lower leaves;scattered,Potato leaf late blight;Potato___Early_blight;Potato___Late_blight
+Potato leaf late blight,potato,,oomycete,water-soaked lesions;necrosis,dark brown;gray;yellow,irregular lesions,leaf edge;scattered,Potato leaf early blight;Potato___Early_blight;Potato___Late_blight
+Potato___Early_blight,potato,,fungal,necrotic spots;concentric rings;chlorosis,brown;yellow,round lesions;concentric rings,lower leaves;scattered,Potato leaf early blight;Potato leaf late blight;Potato___Late_blight
+Potato___Late_blight,potato,,oomycete,water-soaked lesions;necrosis,dark brown;gray;yellow,irregular lesions,leaf edge;scattered,Potato leaf early blight;Potato leaf late blight;Potato___Early_blight
+Potato___healthy,potato,,healthy,normal leaf,green,none,whole leaf,
+Raspberry leaf,raspberry,,healthy,normal leaf,green,none,whole leaf,
+Raspberry___healthy,raspberry,,healthy,normal leaf,green,none,whole leaf,
+Soyabean leaf,soybean,,healthy,normal leaf,green,none,whole leaf,
+Soybean___healthy,soybean,,healthy,normal leaf,green,none,whole leaf,
+Squash Powdery mildew leaf,squash,,fungal,powdery growth;chlorosis,white;yellow;green,powdery patches,leaf surface;scattered,Squash___Powdery_mildew
+Squash___Powdery_mildew,squash,,fungal,powdery growth;chlorosis,white;yellow;green,powdery patches,leaf surface;scattered,Squash Powdery mildew leaf
+Strawberry leaf,strawberry,,healthy,normal leaf,green,none,whole leaf,
+Strawberry___Leaf_scorch,strawberry,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,
+Strawberry___healthy,strawberry,,healthy,normal leaf,green,none,whole leaf,
+Tomato Early blight leaf,tomato,,fungal,necrotic spots;concentric rings;chlorosis,brown;yellow,round lesions;concentric rings,lower leaves;scattered,Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot;Tomato___Early_blight
+Tomato Septoria leaf spot,tomato,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Tomato Early blight leaf;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot;Tomato___Early_blight
+Tomato leaf,tomato,,healthy,normal leaf,green,none,whole leaf,
+Tomato leaf bacterial spot,tomato,,bacterial,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot;Tomato___Early_blight
+Tomato leaf late blight,tomato,,oomycete,water-soaked lesions;necrosis,dark brown;gray;yellow,irregular lesions,leaf edge;scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot;Tomato___Early_blight
+Tomato leaf mosaic virus,tomato,,viral,mosaic;mottling;curling;chlorosis,yellow;green,irregular mottling,whole leaf,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot;Tomato___Early_blight
+Tomato leaf yellow virus,tomato,,viral,mosaic;mottling;curling;chlorosis,yellow;green,irregular mottling,whole leaf,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato mold leaf;Tomato___Bacterial_spot;Tomato___Early_blight
+Tomato mold leaf,tomato,,fungal,mold;yellow spots;chlorosis,yellow;gray;green,moldy patches,lower leaf surface;scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato___Bacterial_spot;Tomato___Early_blight
+Tomato___Bacterial_spot,tomato,,bacterial,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Early_blight
+Tomato___Early_blight,tomato,,fungal,necrotic spots;concentric rings;chlorosis,brown;yellow,round lesions;concentric rings,lower leaves;scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___Late_blight,tomato,,oomycete,water-soaked lesions;necrosis,dark brown;gray;yellow,irregular lesions,leaf edge;scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___Leaf_Mold,tomato,,fungal,mold;yellow spots;chlorosis,yellow;gray;green,moldy patches,lower leaf surface;scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___Septoria_leaf_spot,tomato,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___Spider_mites Two-spotted_spider_mite,tomato,,pest,stippling;webbing;chlorosis,yellow;brown,tiny spots,scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___Target_Spot,tomato,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___Tomato_Yellow_Leaf_Curl_Virus,tomato,,viral,mosaic;mottling;curling;chlorosis,yellow;green,irregular mottling,whole leaf,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___Tomato_mosaic_virus,tomato,,viral,mosaic;mottling;curling;chlorosis,yellow;green,irregular mottling,whole leaf,Tomato Early blight leaf;Tomato Septoria leaf spot;Tomato leaf bacterial spot;Tomato leaf late blight;Tomato leaf mosaic virus;Tomato leaf yellow virus;Tomato mold leaf;Tomato___Bacterial_spot
+Tomato___healthy,tomato,,healthy,normal leaf,green,none,whole leaf,
+complex,apple,,mixed,mixed symptoms;spots;necrosis,brown;yellow;dark,mixed lesions,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;frog_eye_leaf_spot;multiple_diseases;powdery_mildew
+frog_eye_leaf_spot,apple,,fungal,leaf spots;necrosis;chlorosis,brown;yellow;gray,round spots;irregular lesions,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;complex;multiple_diseases;powdery_mildew
+grape leaf,grape,,healthy,normal leaf,green,none,whole leaf,
+grape leaf black rot,grape,,fungal,leaf spots;necrosis;concentric rings,brown;black;yellow,round spots;concentric rings,scattered,Grape___Black_rot;Grape___Esca_(Black_Measles);Grape___Leaf_blight_(Isariopsis_Leaf_Spot)
+healthy,apple,,healthy,normal leaf,green,none,whole leaf,
+multiple_diseases,apple,,mixed,mixed symptoms;spots;necrosis,brown;yellow;dark,mixed lesions,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;powdery_mildew
+powdery_mildew,apple,,fungal,powdery growth;chlorosis,white;yellow;green,powdery patches,leaf surface;scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;multiple_diseases
+rust,apple,,fungal,rust pustules;chlorosis;spots,orange;yellow;brown,round spots;pustules,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;multiple_diseases
+scab,apple,,fungal,scab lesions;spots;necrosis,brown;olive;dark,round spots;scabby lesions,scattered,Apple Scab Leaf;Apple rust leaf;Apple___Apple_scab;Apple___Black_rot;Apple___Cedar_apple_rust;complex;frog_eye_leaf_spot;multiple_diseases
+Unknown___class,unknown,,unknown,unknown,unknown,unknown,unknown,

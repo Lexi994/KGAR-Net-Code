@@ -1,0 +1,11 @@
+numpy
+pandas
+Pillow
+scikit-learn
+tqdm
+PyYAML
+kaggle
+datasets
+matplotlib
+seaborn
+

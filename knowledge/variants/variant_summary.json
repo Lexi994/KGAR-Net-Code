@@ -1,0 +1,83 @@
+[
+  {
+    "variant": "correct",
+    "path": "knowledge/variants/correct.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 76,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  },
+  {
+    "variant": "random_attr",
+    "path": "knowledge/variants/random_attr.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 72,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  },
+  {
+    "variant": "shuffled_mapping",
+    "path": "knowledge/variants/shuffled_mapping.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 77,
+    "num_confusable_edges": 140,
+    "missing_classes": []
+  },
+  {
+    "variant": "random_edges",
+    "path": "knowledge/variants/random_edges.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 76,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  },
+  {
+    "variant": "no_disease",
+    "path": "knowledge/variants/no_disease.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 61,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  },
+  {
+    "variant": "no_symptom",
+    "path": "knowledge/variants/no_symptom.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 59,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  },
+  {
+    "variant": "no_visual_terms",
+    "path": "knowledge/variants/no_visual_terms.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 50,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  },
+  {
+    "variant": "no_crop_pathogen",
+    "path": "knowledge/variants/no_crop_pathogen.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 58,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  },
+  {
+    "variant": "noise10",
+    "path": "knowledge/variants/noise10.csv",
+    "matched_count": 27,
+    "num_classes": 27,
+    "num_attributes": 73,
+    "num_confusable_edges": 52,
+    "missing_classes": []
+  }
+]

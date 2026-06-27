@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and local tools
+.venv/
+.venv-*/
+env/
+venv/
+
+# Local data, checkpoints, and run artifacts
+data/
+datasets/
+runs/
+logs/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+
+# Manuscript and local writing artifacts
+paper/
+prompts/
+
+# Credentials and local configuration
+.env
+.env.*
+kaggle.json
+*credential*
+*credentials*
+*secret*
+*token*
+
+# Editor and OS metadata
+.DS_Store
+.idea/
+.vscode/

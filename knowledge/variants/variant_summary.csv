@@ -1,0 +1,10 @@
+variant,path,matched_count,num_classes,num_attributes,num_confusable_edges,missing_classes
+correct,knowledge/variants/correct.csv,27,27,76,52,[]
+random_attr,knowledge/variants/random_attr.csv,27,27,72,52,[]
+shuffled_mapping,knowledge/variants/shuffled_mapping.csv,27,27,77,140,[]
+random_edges,knowledge/variants/random_edges.csv,27,27,76,52,[]
+no_disease,knowledge/variants/no_disease.csv,27,27,61,52,[]
+no_symptom,knowledge/variants/no_symptom.csv,27,27,59,52,[]
+no_visual_terms,knowledge/variants/no_visual_terms.csv,27,27,50,52,[]
+no_crop_pathogen,knowledge/variants/no_crop_pathogen.csv,27,27,58,52,[]
+noise10,knowledge/variants/noise10.csv,27,27,73,52,[]

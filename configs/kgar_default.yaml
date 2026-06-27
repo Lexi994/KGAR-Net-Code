@@ -1,0 +1,33 @@
+project: KGAR-Net
+seed: 42
+
+data:
+  dataset_type: imagefolder
+  data_root: data
+  train_dir: data/processed/plantdoc/train
+  val_dir: data/processed/plantdoc/val
+  test_dir: data/processed/plantdoc/test
+  image_size: 224
+
+model:
+  name: kgar
+  backbone: resnet50
+  embedding_dim: 512
+  pretrained: true
+
+knowledge:
+  csv: knowledge/disease_knowledge_template.csv
+  lambda_attr: 0.2
+  lambda_rel: 0.1
+
+train:
+  epochs: 30
+  batch_size: 32
+  lr: 0.0003
+  weight_decay: 0.0001
+  num_workers: 8
+  amp: true
+
+output:
+  dir: runs/plantdoc_resnet50_kgar
+
